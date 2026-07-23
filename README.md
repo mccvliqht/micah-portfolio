@@ -6,14 +6,8 @@ Live Demo: https://micahanaya.vercel.app
 
 ---
 
-### Highlights
-- Responsive layout with custom pixel-art UI components.
-- Interactive project cards with flip animations detailing features and tech stack.
-- Built-in live chat modal interface with audio feedback and predefined prompts.
-
 ### Tech Stack
 - **Languages:** HTML5, CSS3, JavaScript (ES6+)
-- **Tools & Libraries:** Pixelarticons, Web Speech API, Vercel
 - **Design:** Cozy green palette with custom rounded container UI
 
 ### Featured Works
