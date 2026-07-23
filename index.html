@@ -4,29 +4,34 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>All About Micah!</title>
+    <link rel="icon" type="image/jpg" href="assets/images/profile.jpg">
     <link rel="stylesheet" href="css/styles.css">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Jua&family=Sniglet:wght@400;800&display=swap" rel="stylesheet">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+   <link href="https://fonts.googleapis.com/css2?family=Jua&family=Sniglet:wght@400;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-    <nav>
-        <div class="logo-div"><h2><a href="#" class="welcome-text">Welcome!</a></h2></div>
-        <ul>
-            <li><a href="#about" id="about">About</a></li>
-            <li><a href="#skills" id="skills">Skills</a></li>
-            <li><a href="#projects" id="projects">Projects</a></li>
-            <li><a href="#contact" id="contact">Contacts</a></li>
-        </ul>
-    </nav>
+        <nav>
+            <div class="logo-div">
+                <a href="#" class="welcome-text">Welcome!</a>
+            </div>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Tech Stack</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contacts</a></li>
+            </ul>
+        </nav>
 
     <main>
-        <section id="about">
-            <img src="assets/images/pic1.jpg" alt="duck pond" id="about-header-img">
 
+        <img src="assets/images/pic1.jpg" alt="duck pond" id="about-header-img">
+
+        <section id="about">
             <div class="about-me">
                 <div class="about-title">
                     <h2>about micah!</h2>
@@ -34,10 +39,12 @@
                 </div>
                 <div class="about-contents">
                     <ul>
-                        <li class="pop-up-modal">Introduction</li>
-                        <li class="pop-up-modal">Latest Updates</li>
-                        <li class="pop-up-modal">Hobbies</li>
-                        <li class="pop-up-modal">Goals</li>
+                        <li class="pop-up-modal" data-modal="intro">Introduction</li>
+                        <li class="pop-up-modal" data-modal="updates">Latest Updates</li>
+                        <li class="pop-up-modal" data-modal="hobbies">Hobbies</li>
+                        <li class="pop-up-modal" data-modal="goals">Goals</li>
+                        <li class="pop-up-modal" data-modal="focus">Current Focus</li>
+                        <li class="pop-up-modal" data-modal="resume">Resume</li>
                     </ul>
                 </div>
             </div>
@@ -236,118 +243,125 @@
                             <img src="assets/images/proj_1.jpg" alt="SignifEye Project">
                         </div>
                         <div class="card-back">
-                            <p>Developed a real-time translator for ASL and FSL with and text and speech output using MediaPipe Hands and TensorFlow.js. I was responsible for the overall system layout and UI design using Figma. Additionally, I handled the machine learning workflow, which involved training datasets in Python and converting them for web use. My capstone project involved working together with a team to test and improve the accuracy of every sign.</p>
+                            <p>Developed a real-time sign language translator featuring text and speech output. Designed the overall system layout and UI in Figma, managed the machine learning workflow, and collaborated with a team to optimize web accuracy.</p>
+    
+                            <p>Tech Stack: TensorFlow.js, MediaPipe, Fingerpose, Python, React.js, Web Speech API, Tailwind CSS, Figma</p>
+    
                             <a href="https://signifeye.vercel.app/" class="project-link" target="_blank" rel="noopener noreferrer">View Project</a>
                         </div>
                     </div>
                     
-                    <h3>SignifEye: Sign Language Translator</h3>
+                    <h3>Sign Language Translator</h3>
                 </div>
 
                 <div class="project-card">
                     <div class="card-inner">
                         <div class="card-front">
-                            <img src="assets/images/proj_2.jpg" alt="Clinic System Project">
+                            <img src="assets/images/proj_2.jpg" alt="Duck Planner">
                         </div>
                         <div class="card-back">
-                            <p>Developed a real-time ASL and FSL translator using TensorFlow.js and MediaPipe.</p>
-                            <a href="https://clinic-system.vercel.app/" class="project-link" target="_blank" rel="noopener noreferrer">View Project</a>
+                            <p>Duck Planner is a pixel-art desktop to-do application built with React and Tauri v2. It features custom frameless window management, a retro 8-bit UI, and offline local data persistence.</p>
+                            <p>Tech Stack: React.js, Tauri v2, CSS3, Web Storage API, Vite, Figma</p>
+                            <a href="https://github.com/mccvliqht/my-duck-app" class="project-link" target="_blank" rel="noopener noreferrer">View Project</a>
                         </div>
                     </div>
                     
-                    <h3>Clinic Appointment System</h3>
+                    <h3>Duck Planner</h3>
                 </div>
 
                 <div class="project-card">
                     <div class="card-inner">
                         <div class="card-front">
-                            <img src="assets/images/proj_3.jpg" alt="SignifEye Project">
+                            <img src="assets/images/proj_3.jpg" alt="Pixel Eyedropper">
                         </div>
                         <div class="card-back">
-                            <p>Developed a real-time ASL and FSL translator using TensorFlow.js and MediaPipe.</p>
-                            <a href="your-link-here.com" class="project-link" target="_blank" rel="no">View Demo</a>
+                            <p>Pixel Eyedropper is a pixel-art Chrome extension built with React and Vite. It lets users sample screen colors using native APIs, auto-copy formatted HEX codes, and manage local palette history.</p>
+                            <p>Tech Stack: React.js, Vite, EyeDropper API, Clipboard API, Chrome Storage API, CSS3</p>
+                            <a href="https://github.com/mccvliqht/EyedropperChromeExtension" class="project-link" target="_blank" rel="noopener noreferrer">View Project</a>
                         </div>
                     </div>
                     
-                    <h3>Virtual Plant with Weather API</h3>
-                </div>
-
-                <div class="project-card">
-                    <div class="card-inner">
-                        <div class="card-front">
-                            <img src="assets/images/proj_4.jpg" alt="SignifEye Project">
-                        </div>
-                        <div class="card-back">
-                            <p>Developed a real-time ASL and FSL translator using TensorFlow.js and MediaPipe.</p>
-                            <a href="your-link-here.com" class="project-link">View Demo</a>
-                        </div>
-                    </div>
-                    
-                    <h3>Arduino Pet Feeder</h3>
-                </div>
-
-                <div class="project-card">
-                    <div class="card-inner">
-                        <div class="card-front">
-                            <img src="assets/images/proj_5.jpg" alt="SignifEye Project">
-                        </div>
-                        <div class="card-back">
-                            <p>Developed a real-time ASL and FSL translator using TensorFlow.js and MediaPipe.</p>
-                            <a href="your-link-here.com" class="project-link">View Demo</a>
-                        </div>
-                    </div>
-                    
-                    <h3>SignifEye</h3>
-                </div>
-
-                <div class="project-card">
-                    <div class="card-inner">
-                        <div class="card-front">
-                            <img src="assets/images/proj_6.jpg" alt="SignifEye Project">
-                        </div>
-                        <div class="card-back">
-                            <p>Developed a real-time ASL and FSL translator using TensorFlow.js and MediaPipe.</p>
-                            <a href="your-link-here.com" class="project-link">View Demo</a>
-                        </div>
-                    </div>
-                    
-                    <h3>SDASDASD</h3>
+                    <h3>Pixel Eyedropper</h3>
                 </div>
             </div>
         </section>
 
 
         <section id="contact">
-
-            <div class="contact-msg">
-                <h2>contact me!</h2>
-                <img src="" alt="">
-                <p>blablabla</p>
-            </div>
-
+            
             <div class="contact-info">
+                <h2>say hello!</h2>
+                <p>please don't hesitate to get in touch — reach out for collaborations, questions, or just to say hi!</p>
                 <ul>
                     <li class="contact-list">
-                        <h4>LinkedIn</h4>
-                        <p>skjdhaksdha</p>
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=micahanaya09@gmail.com" target="_blank" rel="noopener noreferrer"class="btn-email">
+                            <h4>gmail</h4>
+                            <img src="assets/contacts/email.png" alt="Email icon">
+                        </a>
                     </li>
 
                     <li class="contact-list">
-                        <h4>Github</h4>
-                        <p>skjdhaksdha</p>
+                        <a href="https://www.linkedin.com/in/micah-kristine-anaya/" target="_blank" rel="noopener noreferrer" class="btn-linkedin">
+                            <h4>linkedin</h4>
+                            <img src="assets/contacts/linkedin.png" alt="LinkedIn icon">
+                        </a>
                     </li>
 
                     <li class="contact-list">
-                        <h4>Email</h4>
-                        <p>skjdhaksdha</p>
+                        <a href="https://www.facebook.com/anaya.mch/" target="_blank" rel="noopener noreferrer" class="btn-facebook">
+                            <h4>facebook</h4>
+                            <img src="assets/contacts/facebook.png" alt="Facebook icon">
+                        </a>
+                    </li>
+
+                    <li class="contact-list">
+                        <a href="https://github.com/mccvliqht" target="_blank" rel="noopener noreferrer" class="btn-github">
+                            <h4>github</h4>
+                            <img src="assets/contacts/github.png" alt="GitHub icon">
+                        </a>
                     </li>
                 </ul>
             </div>
+
+            <img src="assets/images/duck-contact.png" alt="duck avatar" id="contact-img">
+
         </section>
     </main>
 
     <div class="chat-widget"></div>
-    
+
+    <div id="chat-modal" class="modal-overlay">
+        <div class="browser-window">
+            <div class="browser-header">
+                <div class="nav-arrows">&lt; &gt;</div>
+                <div class="url-bar">micahanaya.portfolio.com</div>
+                <div class="window-controls">
+                    <span class="dot close-btn"></span>
+                    <span class="dot close-btn"></span>
+                    <span class="dot close-btn"></span>
+                </div>
+            </div>
+
+            <div class="chat-profile-bar">
+                <img src="assets/images/profile.jpg" alt="Micah Profile" class="profile-pic">
+                <div class="profile-info">
+                    <span id="modal-title" class="profile-name">micah!</span>
+                    <span id="status-text" class="status-indicator">● online</span>
+                </div>
+            </div>
+
+            <div id="chat-stream" class="chat-stream">
+                </div>
+
+            <div id="quick-replies" class="quick-replies-container">
+                </div>
+        </div>
+    </div>
+
+
     <script src="js/main.js"></script>
+
+
+</div>
 </body>
 </html>
