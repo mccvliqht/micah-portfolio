@@ -2,7 +2,7 @@
 
 > Personal developer portfolio showcasing projects in Web Development, Machine Learning, and Desktop Engineering.
 
-Live Demo: https://micahanaya.vercel.app
+Live Demo: [https://micahanaya.vercel.app](https://micahanaya-portfolio.vercel.app/)
 
 ---
 
