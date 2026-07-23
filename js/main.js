@@ -203,7 +203,7 @@ const chatData = {
         initial: [
             "if you want to learn more about my background, feel free to download my resume!",
             "it's safe, don't worryy<img src='assets/emoji/in-love.png' class='pixel-png-icon' alt='assured'>",
-            '<a href="assets/Anaya-Micah-CV.pdf" download="Anaya-Micah-CV.pdf" class="download-link"><img src="assets/emoji/file.png" class="download-icon" alt="pdf icon"> Anaya-Micah-CV.pdf</a>'
+            '<a href="assets/Anaya_Micah_CV.pdf" download="Anaya-Micah-CV.pdf" class="download-link"><img src="assets/emoji/file.png" class="download-icon" alt="pdf icon"> Anaya-Micah-CV.pdf</a>'
         ],
         options: [
             {
